@@ -1,3 +1,17 @@
-export default function Home() {
-  return <div>Hello NextJS!</div>;
+import { Button } from "@/components/ui/button";
+import { getMe } from "@/service/getMe";
+
+export default async function Home() {
+  const user = await getMe();
+  // console.log(user);
+
+  
+  return (
+    <div>
+      Hello NextJS!
+      <Button size={"xs"} variant={"destructive"}>
+        Click Me
+      </Button>
+    </div>
+  );
 }
