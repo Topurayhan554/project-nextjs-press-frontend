@@ -10,6 +10,8 @@ import {
   Settings,
   CreditCard,
   LogOut,
+  Mails,
+  Star,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -33,6 +35,8 @@ const navItems = [
   { label: "Projects", href: "/projects", icon: FolderKanban },
   { label: "Analytics", href: "/analytics", icon: BarChart3 },
   { label: "Team", href: "/team", icon: Users },
+  { label: "News", href: "/news", icon: Mails },
+  { label: "Premium", href: "/premium", icon: Star },
 ];
 
 const userMenuItems = [
