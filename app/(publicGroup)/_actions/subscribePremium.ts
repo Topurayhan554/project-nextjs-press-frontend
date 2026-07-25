@@ -9,8 +9,6 @@ export const subscribePremium = async () => {
   const accessToken = cookieStore.get("accessToken")?.value || null;
 
   if (!accessToken) {
-    // throw new Error("User Not Logged In!");
-
     return {
       success: false,
       message: "User not logged in!",
@@ -22,10 +20,6 @@ export const subscribePremium = async () => {
     {
       method: "POST",
       headers: {
-        // Authorization : accessToken as unknown as string,
-        // Authorization : `${accessToken}`,
-        // Authorization : `Bearer ${accessToken}`
-
         Cookie: `accessToken=${accessToken}`,
       },
     },
